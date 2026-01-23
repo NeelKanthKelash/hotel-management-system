@@ -39,4 +39,11 @@ public class Room {
     public RoomType getRoomType() {
         return roomType;
     }
+
+	@Override
+	public String toString() {
+		return "Room [number=" + number + ", roomType=" + roomType + ", guest=" + guest + ", isAvailable()="
+				+ isAvailable() + ", getNumber()=" + getNumber() + ", getRoomType()=" + getRoomType() + ", getClass()="
+				+ getClass() + ", hashCode()=" + hashCode() + ", toString()=" + super.toString() + "]";
+	}
 }

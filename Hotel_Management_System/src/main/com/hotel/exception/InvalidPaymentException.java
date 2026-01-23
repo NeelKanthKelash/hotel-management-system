@@ -1,5 +1,13 @@
 package main.com.hotel.exception;
 
-public class InvalidPaymentException {
+public class InvalidPaymentException extends RuntimeException {
 
+	 /**
+	 * 
+	 */
+	private static final long serialVersionUID = 1L;
+
+	 public InvalidPaymentException(String message) {
+	        super(message);
+	    }
 }

@@ -29,4 +29,11 @@ public class Hotel {
         return rooms.stream()
                 .anyMatch(r -> r.getRoomType().equals(type) && r.isAvailable());
     }
+    @Override
+    public String toString() {
+        return "Hotel{name='" + name.getValue() + "'}";
+    }
+
+	
+    
 }

@@ -39,4 +39,14 @@ public class RoomType {
     public int hashCode() {
         return Objects.hash(kind, cost);
     }
+
+	@Override
+	public String toString() {
+		return "RoomType [kind=" + kind + ", cost=" + cost + ", getKind()=" + getKind() + ", getCost()=" + getCost()
+				+ ", hashCode()=" + hashCode() + ", getClass()=" + getClass() + ", toString()=" + super.toString()
+				+ "]";
+	}
+    
+    
+    
 }

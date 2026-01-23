@@ -1,5 +1,10 @@
 package main.com.hotel.exception;
 
-public class InvalidGuestException {
+@SuppressWarnings("serial")
+public class InvalidGuestException extends RuntimeException {
 
+	  public InvalidGuestException(String message) {
+	        super(message);
+	    }
+	
 }
